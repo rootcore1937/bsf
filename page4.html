@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Confidential File</title>
+
+    <!-- No external CSS — all styles are self-contained inline -->
+
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+    <style>
+body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background:
+        radial-gradient(circle at top left,
+            rgba(255,255,255,.18),
+            transparent 40%),
+        radial-gradient(circle at bottom right,
+            rgba(90,62,43,.08),
+            transparent 45%),
+        #b18955;
+
+    color: #2D1B0F;
+}
+
+.card {
+    width: 700px;
+    padding: 45px;
+    border-radius: 24px;
+
+    background: rgba(243, 239, 234, 0.103);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255,255,255,.45);
+
+    box-shadow:
+        0 20px 45px rgba(0,0,0,.18),
+        inset 0 1px 0 rgba(255,255,255,.55);
+
+    text-align: center;
+    position: relative;
+
+    animation: appear 1.2s ease;
+}
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(40px) scale(.92);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+.card h1 {
+    color: #5A3E2B;
+}
+
+#heading {
+    color: #7A5230;
+}
+
+
+        #message {
+            font-size: 20px;
+            line-height: 2;
+            margin-top: 25px;
+            color: #4E342E;
+
+        }
+
+        button {
+            margin-top: 35px;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 999px;
+            cursor: pointer;
+            font-size: 17px;
+            font-weight: bold;
+            background: white;
+            transition: .35s;
+        }
+
+        button:hover {
+            transform: translateY(-4px) scale(1.05);
+            box-shadow: 0 15px 35px rgba(255, 255, 255, .25);
+        }
+
+        .badge {
+            position: absolute;
+            top: 18px;
+            right: 22px;
+            padding: 8px 16px;
+            border-radius: 999px;
+            background: #8B5E3C;
+            color: white;
+            font-size: 13px;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .floating-emoji {
+            position: fixed;
+            z-index: 0;
+            pointer-events: none;
+            font-size: 24px;
+            opacity: 0;
+            animation: floatUp linear infinite;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(100vh) rotate(0deg) scale(0.3);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.6;
+            }
+            85% {
+                opacity: 0.6;
+            }
+            100% {
+                transform: translateY(-10vh) rotate(720deg) scale(1);
+                opacity: 0;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div id="loading">
+
+        <h2 id="status">
+            Arey ruko to zaraaa....
+        </h2>
+
+    </div>
+
+    <div class="card" id="card">
+
+        <span class="badge">🔒 hehehee</span>
+
+        <h1>CONFIDENTIAL FILE</h1>
+
+        <h2 id="heading">
+            Thank You So Much!
+        </h2>
+
+        <p id="message">
+
+            Im so blessed that you are with me
+
+        </p>
+
+        <button onclick="finalMessage()">
+            One Last Click 👀
+        </button>
+
+    </div>
+
+</div>
+
+<script>
+    // 🌸 Floating emojis generator (flowers, cakes, hearts)
+    const emojis = ['🌸', '🌺', '🌷', '🌹', '💐', '💖', '💗', '❤️', '💕', '🎂', '🧁', '✨'];
+    
+    for (let i = 0; i < 25; i++) {
+        const el = document.createElement('div');
+        el.className = 'floating-emoji';
+        el.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+        el.style.left = Math.random() * 100 + '%';
+        el.style.fontSize = (18 + Math.random() * 22) + 'px';
+        el.style.animationDuration = (12 + Math.random() * 18) + 's';
+        el.style.animationDelay = (Math.random() * 2) + 's';
+        document.body.appendChild(el);
+    }
+
+    const loading = document.getElementById("loading");
+const status = document.getElementById("status");
+
+const card = document.getElementById("card");
+
+const heading = document.getElementById("heading");
+const message = document.getElementById("message");
+
+card.style.display = "none";
+
+setTimeout(() => {
+
+    status.innerHTML = "hm...";
+
+},1500);
+
+setTimeout(() => {
+
+    status.innerHTML = "Identity Verified ✅";
+
+},3000);
+
+setTimeout(() => {
+
+    status.innerHTML = "Authorized Viewer:<br><br>❤️(halwa)!!Anushka!!(alien)❤️";
+
+},4500);
+
+setTimeout(() => {
+
+    status.innerHTML = "Age ek surprise hai...";
+
+},6000);
+
+setTimeout(() => {
+
+    loading.style.display="none";
+
+    card.style.display="block";
+
+    confetti({
+        particleCount:120,
+        spread:120,
+        origin:{ y:0.7 }
+    });
+
+    setTimeout(() => {
+        confetti({
+            particleCount:60,
+            spread:80,
+            origin:{ y:0.6 }
+        });
+    },500);
+
+heading.innerHTML =
+"Thik hai ab roasting bhot hui..";
+
+message.innerHTML =
+
+"Agar tu yaha tak aa gayi hai...<br>" +
+"To shayad 2 minute aur deserve karti hai. <br><br>" +
+
+"Pata hai...<br>" +
+"Ye website sirf tujhe roast karne ke liye nahi banayi thi.<br>" +
+"tujhe realize karvane ke liye thi ki meri jagha tera bf bhi tujhe ye de saka tha but its meee!<br><br>" +
+
+"Firt of all thank you soo muchhhh.<br>" +
+"mere calls uthane ke liye meri bheji hui reels ke liye aur meri bate sunne ke liye<br>" +
+"tujhe pata bhi nahi hai ki tera jab call ata hai na to man me esa lagta hai ki ha yr koi to hai mere pas.<br><br>" +
+
+"kher beete kuch dino se apni bate thodi kam si ho gayi hai<br>" +
+"me bas tujhe ye kehna chahta hu ki mene zindagi me bhot log khoye hai<br>" +
+"bhot sare log yade banke reh gaye aur bhot sare feeling banke<br>" +
+"but yr me tujhe unme se nahi dekhna chahta<br><br>" +
+
+"me chahta hu ki aaj ke 5 saal bad bhi apan ese h rahe jese abhi hai<br>" +
+"tu aaj kal calls nahi karti ignore karti rehti hai to bura lagta hai yr<br>" +
+"kher anyways vo teri personal life hai teri choice hai me kuch nahi kahunga<br><br>" +
+
+"but still thank you so much for feeling me that ki mere liye koi to exist karta hai duniya me<br>" +
+"Agar possible ho...<br>" +
+"To aaj call kar lena madam jii🙏<br><br>" +
+
+"Baaki...<br>" +
+"Tujhe roast to me age har website me karunga";
+
+},8000);
+
+
+function finalMessage(){
+
+    alert("<<< FINAL POPUP PLACEHOLDER >>>");
+
+}
+</script>
+
+</body>
+</html>

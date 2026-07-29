@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+    <style>
+        body {
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    background:
+        radial-gradient(circle at top left,
+            rgba(255,255,255,.15),
+            transparent 40%),
+        radial-gradient(circle at bottom right,
+            rgba(90,62,43,.08),
+            transparent 45%),
+        #D2B48C;
+
+    color: #2D1B0F;
+}
+
+.card {
+    width: 720px;
+    min-height: 450px;
+
+    padding: 35px 40px;
+
+    background: rgba(248,241,231,.75);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255,255,255,.45);
+    border-radius: 24px;
+
+    box-shadow:
+        0 20px 45px rgba(0,0,0,.18),
+        inset 0 1px rgba(255,255,255,.5);
+
+    animation: appear .8s ease;
+}
+
+h1 {
+    text-align: center;
+    color: #5A3E2B;
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-size: 36px;
+}
+
+#message {
+    font-family: Consolas, "Courier New", monospace;
+
+    font-size: 18px;
+    line-height: 1.8;
+
+    color: #3D2A1D;
+
+    white-space: normal;
+}
+
+button {
+    margin-top: 30px;
+
+    padding: 14px 35px;
+
+    border: none;
+    border-radius: 999px;
+
+    background: #8B5E3C;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: .25s;
+}
+
+button:hover {
+    background: #6F472C;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.2);
+}
+
+button:active {
+    transform: scale(.97);
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(.97);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+</style>
+<head>
+    <title>Analysis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🔍 Best Friend Analysis</h1>
+
+<p id="message">
+Starting scan...
+</p>
+
+</div>
+
+
+<script>
+
+let msg = document.getElementById("message");
+
+
+msg.innerHTML = "🔍 Best Friend Analysis System v3.7";
+
+setTimeout(() => {
+    msg.innerHTML += "<br><br>Initializing...";
+}, 1000);
+
+setTimeout(() => {
+    msg.innerHTML += "<br>█░░░░░░░░░ 10%";
+}, 2000);
+
+setTimeout(() => {
+    msg.innerHTML += "<br><br>Checking IQ...";
+}, 3000);
+
+setTimeout(() => {
+    msg.innerHTML += "<br>████░░░░░░ 40%";
+}, 4000);
+
+setTimeout(() => {
+    msg.innerHTML += "<br><br>Checking patience...";
+}, 5000);
+
+setTimeout(() => {
+    msg.innerHTML += "<br>███████░░░ 75%";
+}, 6000);
+
+setTimeout(() => {
+    msg.innerHTML += "<br><br>Checking ability to stop talking...";
+}, 7000);
+
+setTimeout(() => {
+    msg.innerHTML += "<br>██████████ 100%";
+}, 8000);
+
+setTimeout(() => {
+    msg.innerHTML += "<br><br>📄 FINAL REPORT";
+}, 9000);
+
+setTimeout(() => {
+    msg.innerHTML += "<br>Loading...";
+}, 10000);
+
+setTimeout(() => {
+    msg.innerHTML += "<br>.";
+}, 10500);
+
+setTimeout(() => {
+    msg.innerHTML += "<br>..";
+}, 11000);
+
+setTimeout(() => {
+    msg.innerHTML += "<br>...";
+}, 11500);
+
+setTimeout(() => {
+    msg.innerHTML += "<br><br>❌ ACCESS DENIED";
+}, 12500);
+
+setTimeout(() => {
+    msg.innerHTML += "<br><br>Reason:";
+}, 13500);
+
+setTimeout(() => {
+    msg.innerHTML += "<br>Subject is too pagal to generate a normal report.";
+}, 14500);
+
+setTimeout(() => {
+    msg.innerHTML += "<br><br>Generating alternate report...";
+}, 16000);
+
+setTimeout(() => {
+    msg.innerHTML +=
+    "<br><br>📄 <b>ALTERNATE REPORT</b>" +
+    "<br><br>Chiiiiii bhai... ewwww 🤢" +
+    "<br>System ko bhi trauma ho gaya." +
+    "<br><br>......par......" +
+    "<br><br>Thank you bol tere sath rehne ke liye ❤️" +
+    "<br>(Mujhse accha best friend tujhe kahin nahi milega 😎)";
+}, 18000);
+
+setTimeout(() => {
+    msg.innerHTML +=
+    "<br><br><button onclick='revenge()'>😤 Revenge</button>";
+}, 18500);
+
+function revenge() {
+    window.location.href = "page3.html";
+}
+
+</script>
+
+</body>
+</html>
